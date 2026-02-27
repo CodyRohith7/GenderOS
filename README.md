@@ -1,6 +1,4 @@
 <div align="center">
-  <img src="https://via.placeholder.com/150/000000/FFFFFF/?text=GenderOS" alt="GenderOS Logo" width="150" height="150">
-  <br/>
   <h1>GenderOS</h1>
   <p><strong>The world's first AI-powered operating system that diagnoses, quantifies, and actively rewrites harmful gender arrangements.</strong></p>
   <p>
@@ -14,27 +12,27 @@
 
 <hr/>
 
-## 🌟 Overview
+## Overview
 
 GenderOS is a revolutionary platform designed to identify and quantify the invisbilized labor and systemic biases inherent in modern gender arrangements. By using an advanced Conversational AI Diagnostic tool, GenderOS extracts nuanced signals of unpaid care burdens, restrictive social norms, safety risks, and lost opportunities, providing both individual users and institutions with actionable, data-driven insights to foster equity.
 
 ---
 
-## ✨ Features
+## Features
 
-- **🗣️ Conversational Chat Diagnostic:** An interactive, conversational survey interface that seamlessly guides users through a comprehensive assessment of their time, responsibilities, and challenges.
-- **📊 Real-time Scoring Engine:** Employs advanced logic to calculate individualized scores in four key dimensions:
-  - 🕒 **Unpaid Care Burden**
-  - ⛓️ **Normative Pressure**
-  - 🛡️ **Safety & Mobility Risk**
-  - 📉 **Opportunity Loss Gap**
-- **📈 Personal Dashboards:** Visualizations of an individual's unique systemic burden, helping to validate personal struggles through empirical data.
-- **🏢 Institutional View (Admin Dashboard):** Aggregated analytics and demographic insights for organizations, featuring automatically generated AI policy recommendations mapped directly to the community's most critical burden areas.
-- **🚀 Demo Mode Ready:** Pre-configured data seeding script specifically built for hacking, presentations, and rapid deployment. 
+- **Conversational Chat Diagnostic:** An interactive, conversational survey interface that seamlessly guides users through a comprehensive assessment of their time, responsibilities, and challenges.
+- **Real-time Scoring Engine:** Employs advanced logic to calculate individualized scores in four key dimensions:
+  - **Unpaid Care Burden**
+  - **Normative Pressure**
+  - **Safety & Mobility Risk**
+  - **Opportunity Loss Gap**
+- **Personal Dashboards:** Visualizations of an individual's unique systemic burden, helping to validate personal struggles through empirical data.
+- **Institutional View (Admin Dashboard):** Aggregated analytics and demographic insights for organizations, featuring automatically generated AI policy recommendations mapped directly to the community's most critical burden areas.
+- **Demo Mode Ready:** Pre-configured data seeding script specifically built for hacking, presentations, and rapid deployment. 
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend (Next.js)
 - **Framework:** Next.js 16 (App Router)
@@ -50,7 +48,7 @@ GenderOS is a revolutionary platform designed to identify and quantify the invis
 
 ---
 
-## 🚀 Quick Start (Windows Only)
+## Quick Start (Windows Only)
 
 For evaluating the project quickly locally, you can use the built-in batch script which automatically installs dependencies, seeds the database with demo values, and spins up both the frontend and backend servers.
 
@@ -63,7 +61,7 @@ run_dev.bat
 
 ---
 
-## 💻 Manual Installation
+## Manual Installation
 
 Ensure you have **Python 3.9+** and **Node.js 18+** installed before proceeding.
 
@@ -104,7 +102,7 @@ npm run dev
 
 ---
 
-## 🔮 Demo Mode (Seeding Data)
+## Demo Mode (Seeding Data)
 
 To visualize the power of the **Institutional Dashboard** immediately without manually running hundreds of diagnostic surveys, you can run the demo script. This will populate your SQLite database with 150+ realistic anonymized survey records.
 
@@ -117,7 +115,7 @@ python -m backend.seed_data
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 GenderOS/
@@ -144,5 +142,5 @@ GenderOS/
 ---
 
 <div align="center">
-  <p>Built with ❤️ to redefine systemic bias into actionable technical solutions.</p>
+  <p>Built to redefine systemic bias into actionable technical solutions.</p>
 </div>
